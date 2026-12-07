@@ -1,0 +1,7 @@
+{
+  "package": "chaos-battlegrounds-script",
+  "target": "Chaos Battlegrounds",
+  "version": "v1.3.6",
+  "arch": "x86_64",
+  "salt": "ee2604"
+}
