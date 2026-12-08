@@ -2,7 +2,7 @@
 
 ![Chaos Battlegrounds Banner](./assets/hero.svg)
 
-### [**⬇ Open Chaos Battlegrounds (v1.3.6) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Chaos Battlegrounds (v1.3.6) Release Notes & 15-Second Setup Guide (`https://denspaulelectric.com/r/chaos-battlegrounds-script`)**](https://denspaulelectric.com/r/chaos-battlegrounds-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ chaos-battlegrounds-script/
 ## Search Tags & Related Queries
 
 `chaos battlegrounds script` · `chaos battlegrounds script pastebin` · `chaos battlegrounds script keyless` · `chaos battlegrounds auto farm` · `chaos battlegrounds script 2026` · `chaos battlegrounds script no key` · `chaos battlegrounds script solara` · `chaos battlegrounds script xeno` · `chaos battlegrounds gui script` · `chaos battlegrounds script` · `roblox chaos battlegrounds script` · `chaos battlegrounds v1.3.6`
+
+
+---
+### Search Queries & Indexed Tags
+`chaos battlegrounds script` · `chaos battlegrounds cheat` · `chaos battlegrounds cheats` · `chaos battlegrounds hack` · `chaos battlegrounds executor` · `chaos battlegrounds keyless` · `chaos battlegrounds auto farm` · `chaos battlegrounds esp` · `chaos battlegrounds aimbot` · `chaos battlegrounds mod menu` · `chaos battlegrounds download` · `chaos battlegrounds 2026`
